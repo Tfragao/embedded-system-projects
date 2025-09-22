@@ -1,0 +1,24 @@
+# Ignore build artifacts and compiled output
+*.o
+*.elf
+*.bin
+*.hex
+
+# Ignore build/ and Debug/ folders (all projects)
+build/
+Debug/
+*/build/
+*/Debug/
+*.launch
+*.cfg
+
+# STM32CubeIDE and other IDE files (optional)
+.cproject
+.project
+.settings/
+
+# Ignore backups and OS-specific files
+*~
+*.swp
+.DS_Store
+Thumbs.db
